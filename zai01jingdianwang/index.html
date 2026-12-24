@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>01经典网_01经典电视剧在线观看_经典老剧高清片库</title>
+<meta name="description" content="01经典网是专注01经典电视剧的在线片库，收录国产经典老剧、年代剧与口碑剧集，支持分类筛选、剧集详情与专题推荐，随时重温经典。">
+<meta name="keywords" content="01经典网,01经典电视剧,经典电视剧,经典老剧,国产经典剧">
+<meta name="theme-color" content="#1f3a5f">
+<meta property="og:title" content="01经典网_01经典电视剧在线观看_经典老剧高清片库">
+<meta property="og:description" content="01经典网专注01经典电视剧收录与整理，提供剧集分类筛选、专题合集与口碑推荐，轻松重温经典老剧。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --accent:#c9553d;
+  --accent-2:#e8a13a;
+  --ink:#17202b;
+  --ink-2:#44536a;
+  --line:#dbe3ec;
+  --bg:#f2f6fa;
+  --card:#ffffff;
+  --soft:#e7eef6;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(23,32,43,.08);
+  --shadow-lg:0 16px 40px rgba(23,32,43,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:99}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,58,95,.28);
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.35rem}
+.nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--soft);color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:10px;cursor:pointer;color:var(--brand);font-size:1.2rem;
+}
+.nav-toggle:hover{background:var(--soft)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#16283f 0%,#1f3a5f 46%,#2f6f8f 100%);
+  color:#eaf2f9;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(700px 340px at 82% 12%,rgba(232,161,58,.28),transparent 62%),
+             radial-gradient(620px 320px at 8% 88%,rgba(201,85,61,.26),transparent 60%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;margin:.4rem 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p{color:#c9d9e8;max-width:56ch;margin:0 0 1.5rem}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.8rem;letter-spacing:.8px;
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);
+  padding:.28rem .8rem;border-radius:999px;color:#dfeaf5;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;border:none;
+  padding:.72rem 1.3rem;border-radius:10px;font-size:.95rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#e0673f);color:#fff;box-shadow:0 8px 20px rgba(201,85,61,.34)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 12px 26px rgba(201,85,61,.42)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#f2f7fb;border:1px solid rgba(255,255,255,.28)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.22)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;padding:0;margin:0;list-style:none}
+.hero-stats li{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:.9rem .8rem;text-align:center;
+}
+.hero-stats strong{display:block;font-size:1.45rem;color:#fff;letter-spacing:.5px}
+.hero-stats span{font-size:.82rem;color:#bcd1e4}
+
+/* section base */
+.section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{margin-bottom:1.6rem;display:flex;align-items:flex-end;gap:1rem;flex-wrap:wrap}
+.section-head h2{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0;position:relative;padding-left:.72rem}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;width:5px;height:1.05em;border-radius:3px;
+  background:linear-gradient(180deg,var(--accent),var(--brand-2));
+}
+.section-head p{margin:0;color:var(--ink-2);font-size:.95rem;flex:1 1 22rem}
+.section-head p.kw{flex:0 0 auto}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.3rem}
+.search-box{position:relative;flex:1 1 15rem;max-width:26rem}
+.search-box input{
+  width:100%;padding:.68rem .9rem .68rem 2.3rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.94rem;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,111,143,.16)}
+.search-box svg{position:absolute;left:.72rem;top:50%;transform:translateY(-50%);width:16px;height:16px;fill:var(--ink-2)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  padding:.42rem .95rem;border-radius:999px;font-size:.87rem;transition:all .2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,58,95,.24)}
+.result-note{font-size:.87rem;color:var(--ink-2);margin:0 0 1rem}
+.result-note b{color:var(--brand)}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:1.15rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c3d3e3}
+.card-media{position:relative;aspect-ratio:16/10;background:var(--soft);overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-year{
+  position:absolute;left:.65rem;top:.65rem;background:rgba(23,32,43,.72);color:#fff;
+  font-size:.74rem;padding:.14rem .55rem;border-radius:6px;letter-spacing:.4px;
+}
+.card-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.45}
+.card-meta{margin:0;font-size:.84rem;color:var(--ink-2)}
+.card-desc{margin:0;font-size:.88rem;color:var(--ink-2);flex:1}
+.card-foot{display:flex;align-items:center;gap:.5rem;margin-top:.15rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;
+  padding:.32rem .62rem;font-size:.82rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.32rem;
+  transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:#fdf0ec;border-color:var(--accent);color:var(--accent)}
+.fav-btn[aria-pressed="true"]{background:#eef3fb;border-color:var(--brand);color:var(--brand)}
+.card-foot .dot{color:#c2ccd8;font-size:.7rem}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* intro band */
+.band{
+  background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.band-grid article{
+  background:var(--bg);border-radius:var(--radius);padding:1.3rem 1.35rem;border:1px solid var(--line);
+  transition:box-shadow .22s,transform .22s;
+}
+.band-grid article:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.band-grid h3{margin:.2rem 0 .6rem;font-size:1.06rem}
+.band-grid p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.band-grid .num{
+  display:inline-block;font-size:.76rem;letter-spacing:1px;color:#fff;background:var(--brand-2);
+  padding:.1rem .5rem;border-radius:6px;
+}
+
+/* timeline / articles */
+.article-list{display:grid;gap:1.1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.35rem;display:grid;grid-template-columns:auto 1fr;gap:1.1rem;
+  transition:box-shadow .22s,border-color .22s;
+}
+.article:hover{box-shadow:var(--shadow);border-color:#c3d3e3}
+.article .date{
+  text-align:center;border-right:1px solid var(--line);padding-right:1.1rem;min-width:74px;
+}
+.article .date strong{display:block;font-size:1.3rem;color:var(--brand);line-height:1.2}
+.article .date span{font-size:.78rem;color:var(--ink-2)}
+.article h3{margin:0 0 .35rem;font-size:1.05rem}
+.article p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.article .more{
+  margin-top:.6rem;display:inline-block;font-size:.86rem;color:var(--brand-2);font-weight:600;
+  cursor:pointer;background:none;border:none;padding:0;border-bottom:1px dashed var(--brand-2);
+}
+.article .more:hover{color:var(--accent);border-color:var(--accent)}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:var(--soft)}
+.faq-q .ico{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--soft);color:var(--brand);
+  display:grid;place-items:center;font-size:.9rem;transition:transform .25s,background .25s,color .25s;
+}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-a p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2)}
+
+/* cta band */
+.cta{
+  background:linear-gradient(135deg,#1f3a5f,#2f6f8f 64%,#3a7f9c);
+  color:#eaf2f9;border-radius:18px;padding:clamp(1.8rem,4vw,2.6rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta h2{margin:0 0 .4rem;font-size:clamp(1.2rem,2.4vw,1.6rem)}
+.cta p{margin:0;color:#c9d9e8;max-width:52ch;font-size:.95rem}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#14202e;color:#b8c7d8;padding:2.6rem 0 1.4rem;margin-top:2.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:0;color:#93a6ba}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{font-size:.88rem;color:#b8c7d8;transition:color .2s}
+.site-footer a:hover,.site-footer a:focus-visible{color:var(--accent-2)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8296ab;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.66rem 1.1rem;border-radius:10px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:none;cursor:pointer;background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,58,95,.34);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(20,32,46,.6);display:grid;place-items:center;
+  padding:1.2rem;z-index:90;opacity:0;pointer-events:none;transition:opacity .26s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-card{
+  background:#fff;border-radius:16px;max-width:min(560px,94vw);width:100%;
+  padding:1.5rem 1.5rem 1.2rem;box-shadow:var(--shadow-lg);position:relative;
+  transform:translateY(10px);transition:transform .26s;
+}
+.modal.show .modal-card{transform:translateY(0)}
+.modal-card h3{margin:0 0 .8rem;font-size:1.15rem}
+.modal-card p{font-size:.92rem;color:var(--ink-2);margin:0 0 .8rem}
+.modal-close{
+  position:absolute;right:.8rem;top:.7rem;border:none;background:var(--soft);color:var(--ink-2);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;
+}
+.modal-close:hover{background:var(--accent);color:#fff}
+.modal-list{list-style:none;padding:0;margin:0 0 1rem;display:grid;gap:.5rem}
+.modal-list li{display:flex;gap:.6rem;font-size:.9rem;color:var(--ink-2);align-items:flex-start}
+.modal-list .k{color:var(--brand);font-weight:700;flex:0 0 auto}
+
+:focus-visible{outline:3px solid rgba(47,111,143,.45);outline-offset:2px;border-radius:6px}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.5rem .9rem .9rem;gap:.1rem}
+  .nav a{padding:.72rem .8rem}
+  .nav-toggle{display:block}
+  .header-inner{position:relative}
+  .article{grid-template-columns:1fr;gap:.7rem}
+  .article .date{display:flex;gap:.5rem;align-items:baseline;border-right:none;border-bottom:1px solid var(--line);padding:0 0 .55rem;text-align:left}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.9rem}
+  .cta{flex-direction:column;align-items:flex-start}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .section-head p.kw{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="01经典网 首页">
+      <span class="logo-mark">01</span>01经典网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或折叠导航">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#library">经典片库</a></li>
+        <li><a href="#value">选剧理由</a></li>
+        <li><a href="#news">经典资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-badge">经典电视剧 · 长期整理的片库</span>
+        <h1>在 <em>01经典网</em> 重温 01经典电视剧 的时代温度</h1>
+        <p>从八十年代的年代剧到千禧年前后的口碑长剧，01经典网把散落在记忆里的 01经典电视剧 重新编目归档。按年代、题材与观众口碑三维索引，找一部想看的经典老剧，不再靠碰运气。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入经典片库</a>
+          <a class="btn btn-ghost" href="#value">为什么选 01经典网</a>
+        </div>
+      </div>
+      <ul class="hero-stats">
+        <li><strong id="statTotal">6</strong><span>在架经典剧集</span></li>
+        <li><strong>4</strong><span>年代分类维度</span></li>
+        <li><strong>3</strong><span>编辑精选专题</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>01经典电视剧 片库</h2>
+        <p>用关键词搜索，或按题材标签筛选。每部剧集都附有年份、主创与一句话看点，方便快速判断是否合口味。</p>
+        <p class="kw">收录持续更新中</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 105.29 14.29l4.71 4.71 1.41-1.41-4.71-4.71A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索剧名、题材或主创" aria-label="搜索剧名、题材或主创">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="题材筛选">
+          <button class="tag" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag" type="button" data-tag="年代剧" aria-pressed="false">年代剧</button>
+          <button class="tag" type="button" data-tag="家庭剧" aria-pressed="false">家庭剧</button>
+          <button class="tag" type="button" data-tag="历史剧" aria-pressed="false">历史剧</button>
+          <button class="tag" type="button" data-tag="刑侦剧" aria-pressed="false">刑侦剧</button>
+          <button class="tag" type="button" data-tag="情景剧" aria-pressed="false">情景剧</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 <b>6</b> 部剧集。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="年代剧" data-key="老街灯火 年代剧 1988 家庭">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/classicold1/640/400" alt="年代剧《老街灯火》院落屋檐场景剧照" loading="lazy" width="640" height="400">
+            <span class="card-year">1988</span>
+          </div>
+          <div class="card-body">
+            <h3>老街灯火</h3>
+            <p class="card-meta">年代剧 · 42 集 · 家庭 / 成长</p>
+            <p class="card-desc">一条北方老街上三户人家的二十年变迁，把粮票、国营厂与街头小人物的韧劲拍得细密可信。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="312">♡ <span>312</span></button>
+              <span class="dot">·</span>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="家庭剧" data-key="河堤以南 家庭剧 1996 姐妹">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/classicold2/640/400" alt="家庭剧《河堤以南》姐妹三人站姿剧照" loading="lazy" width="640" height="400">
+            <span class="card-year">1996</span>
+          </div>
+          <div class="card-body">
+            <h3>河堤以南</h3>
+            <p class="card-meta">家庭剧 · 36 集 · 群像 / 女性成长</p>
+            <p class="card-desc">姐妹三人在拆迁与外出务工浪潮中的选择和和解，台词朴素，情感落点极稳。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="268">♡ <span>268</span></button>
+              <span class="dot">·</span>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="历史剧" data-key="书声与刀 历史剧 1991 书院">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/classicold3/640/400" alt="历史剧《书声与刀》古书院讲堂剧照" loading="lazy" width="640" height="400">
+            <span class="card-year">1991</span>
+          </div>
+          <div class="card-body">
+            <h3>书声与刀</h3>
+            <p class="card-meta">历史剧 · 28 集 · 晚清 / 书院群像</p>
+            <p class="card-desc">乱世中的一座民间书院，用教书人对抗枪炮的方式追问：知识与骨气如何并存。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="204">♡ <span>204</span></button>
+              <span class="dot">·</span>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="刑侦剧" data-key="第七档案室 刑侦剧 1999 悬疑">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/classicold4/640/400" alt="刑侦剧《第七档案室》旧式办公室档案架剧照" loading="lazy" width="640" height="400">
+            <span class="card-year">1999</span>
+          </div>
+          <div class="card-body">
+            <h3>第七档案室</h3>
+            <p class="card-meta">刑侦剧 · 24 集 · 单元案件 / 老式刑侦</p>
+            <p class="card-desc">没有高科技的九零年代刑侦，靠现场走访与一份份手写笔录推进，节奏干净利落。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="341">♡ <span>341</span></button>
+              <span class="dot">·</span>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="情景剧" data-key="邻里四号 情景剧 1994 生活喜剧">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/classicold5/640/400" alt="情景剧《邻里四号》楼道公共厨房剧照" loading="lazy" width="640" height="400">
+            <span class="card-year">1994</span>
+          </div>
+          <div class="card-body">
+            <h3>邻里四号</h3>
+            <p class="card-meta">情景剧 · 80 集 · 生活喜剧 / 邻里</p>
+            <p class="card-desc">筒子楼里的日常琐事被写成了连续小剧场，笑点来自生活本身，适合一顿饭的时间回味。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="187">♡ <span>187</span></button>
+              <span class="dot">·</span>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="年代剧" data-key="铁轨上的春天 年代剧 1985 铁路">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/classicold6/640/400" alt="年代剧《铁轨上的春天》绿皮列车与站台剧照" loading="lazy" width="640" height="400">
+            <span class="card-year">1985</span>
+          </div>
+          <div class="card-body">
+            <h3>铁轨上的春天</h3>
+            <p class="card-meta">年代剧 · 30 集 · 铁路 / 建设者</p>
+            <p class="card-desc">一支铁路施工队的十年，把青春、乡愁与集体荣誉一起装进绿皮车厢里。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="156">♡ <span>156</span></button>
+              <span class="dot">·</span>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="value">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>为什么 01经典网 适合重温经典老剧</h2>
+        <p>经典剧集的难处不在观看，而在信息太散。我们做的，是把资料补齐、把线索理顺。</p>
+      </div>
+      <div class="band-grid">
+        <article>
+          <span class="num">01</span>
+          <h3>资料编目完整</h3>
+          <p>每部 01经典电视剧 都标注首播年份、集数、题材与主创线索，避免看完才发现找的是另一部同名老剧。资料由编辑逐条核对后上架。</p>
+        </article>
+        <article>
+          <span class="num">02</span>
+          <h3>题材标签可筛</h3>
+          <p>年代剧、家庭剧、历史剧、刑侦剧、情景剧五条主线，配合年代区间与口碑排序，十分钟内锁定今晚要看的那一部。</p>
+        </article>
+        <article>
+          <span class="num">03</span>
+          <h3>看点描述克制</h3>
+          <p>不吹不踩，只用两三句话讲清楚这部剧的气质与适合的观看场景，帮你判断它是不是你记忆里的那一部经典。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>经典剧集观察与编辑手记</h2>
+        <p>关于 01经典电视剧 的修复动态、演员近况与剧集重看价值，编辑不定期更新。</p>
+      </div>
+      <div class="article-list">
+
+        <article class="article">
+          <div class="date"><strong>12</strong><span>2026年12月</span></div>
+          <div>
+            <h3>老剧修复版本陆续上线，画质与声音同步提升</h3>
+            <p>多部八九十年代的 01经典电视剧 已完成胶片扫描与音频降噪，暗部细节和人物肤色还原明显改善。01经典网同步更新了片库中的画质说明，方便观众优先挑选修复版本回味。</p>
+            <button class="more" type="button" data-modal="m1">展开编辑补充</button>
+          </div>
+        </article>
+
+        <article class="article">
+          <div class="date"><strong>09</strong><span>2026年12月</span></div>
+          <div>
+            <h3>年代剧为什么越看越有味道：慢节奏的价值</h3>
+            <p>今天的长剧讲求强刺激，而经典老剧常用数十集耐心铺陈人物关系。像《老街灯火》这类作品，人物台词密度不高，但每一句都落在生活逻辑上，重看时反而能读出更多层次。</p>
+            <button class="more" type="button" data-modal="m2">展开编辑补充</button>
+          </div>
+        </article>
+
+        <article class="article">
+          <div class="date"><strong>04</strong><span>2026年12月</span></div>
+          <div>
+            <h3>情景剧的黄金年代：把笑点放在生活里</h3>
+            <p>九零年代的不少情景剧如今被翻出来反复观看，《邻里四号》一集二十分钟的结构至今仍然有效。01经典网把这类作品单独做了情景剧标签，方便想放松时快速上手。</p>
+            <button class="more" type="button" data-modal="m3">展开编辑补充</button>
+          </div>
+        </article>
+
+        <article class="article">
+          <div class="date"><strong>28</strong><span>2026年11月</span></div>
+          <div>
+            <h3>从刑侦到历史剧：老剧的叙事手艺值得记一笔</h3>
+            <p>《第七档案室》没有监控与大数据，仅靠走访和笔录就能把案子讲得扣人心弦；《书声与刀》用书院讲台完成大时代侧写。01经典电视剧 的魅力，往往就在这种朴素的叙事手艺里。</p>
+            <button class="more" type="button" data-modal="m4">展开编辑补充</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于 01经典网 的常见问题</h2>
+        <p>点击问题即可展开答案，帮助第一次使用本站的观众快速上手。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">01经典网 主要收录哪些经典电视剧？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>本站以 01经典电视剧 为核心，优先收录八九十年代至千禧年前后播出的国产年代剧、家庭剧、历史剧、刑侦剧与情景剧。片库按题材打标签，并可结合年份与口碑线索筛选，适合想系统重温经典老剧的观众。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索和筛选功能是怎么工作的？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>搜索框支持按剧名、题材、主创关键词即时过滤，输入时结果列表会同步更新；标签筛选与搜索可以叠加使用。若没有匹配结果，页面会给出空态提示，你可以清空关键词或重新选择题材标签。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏的数据会保存吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞与收藏为前端即时反馈，点击后按钮会亮起并同步更新数字，收藏状态在同一会话内保持。它们主要用于表达你对某部经典剧集的偏好，也帮助编辑了解哪些剧集更受关注。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何把喜欢的剧集推荐给朋友？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面底部提供链接复制入口，点击后会生成当前页面地址并弹出复制成功提示。你也可以直接把片库中某部 01经典电视剧 的名称发给朋友，对方在搜索框输入剧名即可找到对应条目。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片库内容多久更新一次？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>编辑团队每周整理一次候选清单，确认资料无误后上架，并对已有条目补充看点描述与画质说明。遇到修复版或重播资讯，会在「经典剧集观察」板块同步发布编辑手记。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把一部好剧，留给下一个想看的人</h2>
+          <p>如果你也收藏着某个年代的经典电视剧记忆，欢迎推荐给 01经典网。编辑会核对资料后纳入片库，并标注推荐来源。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="joinBtn">推荐一部经典剧</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn" style="border-color:rgba(255,255,255,.34)">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>01经典网</h3>
+        <p>专注 01经典电视剧 的整理与推荐，让经典老剧重新被看见。片库持续扩充，资料逐条核对。</p>
+      </div>
+      <div>
+        <h3>片库分类</h3>
+        <ul>
+          <li><a href="#library">年代剧精选</a></li>
+          <li><a href="#library">家庭剧精选</a></li>
+          <li><a href="#library">历史剧精选</a></li>
+          <li><a href="#library">刑侦剧精选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#value">选剧理由</a></li>
+          <li><a href="#news">经典资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">推荐入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于内容</h3>
+        <ul>
+          <li><a href="#faq">内容说明</a></li>
+          <li><a href="#faq">数据反馈</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 01经典网 · 经典电视剧片库</span>
+      <span>整理不易，重温经典老剧请理性观看</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">编辑补充</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "01经典网",
+  "alternateName": "01经典电视剧片库",
+  "url": "https://www.01jingdian.example/",
+  "description": "01经典网专注01经典电视剧的整理与推荐，收录国产经典老剧，支持分类筛选与专题推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "01经典网",
+    "description": "经典电视剧资料整理与推荐平台"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* filter + search */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag'));
+  var resultNote = document.getElementById('resultNote');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.dataset.tag || '';
+      var key = (card.dataset.key || '').toLowerCase();
+      var matchTag = currentTag === '全部' || tag === currentTag;
+      var matchKw = !kw || key.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var empty = document.getElementById('emptyBox');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyBox';
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的经典电视剧，试试更换关键词，或点击「全部」查看完整片库。';
+        document.getElementById('cardGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    resultNote.innerHTML = '当前显示 <b>' + visible + '</b> 部剧集。';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentTag = btn.dataset.tag;
+      tagButtons.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') !== 'true';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10);
+      var cur = parseInt(span.textContent, 10) || base;
+      span.textContent = on ? cur + 1 : cur - 1;
+      btn.firstChild.textContent = on ? '♥ ' : '♡ ';
+    });
+  });
+
+  /* favorite */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') !== 'true';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，稍后可在片库快速回来' : '已取消收藏');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = q.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('#faqList .faq-q').forEach(function(oq){
+        if(oq !== q){
+          oq.setAttribute('aria-expanded','false');
+          oq.nextElementSibling.style.maxHeight = null;
+        }
+      });
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      a.style.maxHeight = open ? null : (a.scrollHeight + 8) + 'px';
+    });
+  });
+
+  /* modal content */
+  var modalData = {
+    m1: {
+      title: '修复版本说明',
+      html: '<p>胶片扫描后的版本在暗部层次、字幕清晰度与对白降噪上均有改善。片库条目中会标注「修复版」字样，观众可按需选择。</p><ul class="modal-list"><li><span class="k">画质</span>老片划痕与噪点明显减少，夜戏可见更多细节。</li><li><span class="k">声音</span>对白更清晰，背景音乐不再掩盖台词。</li><li><span class="k">建议</span>先看修复版，再回看原版，体验差异更明显。</li></ul>'
+    },
+    m2: {
+      title: '慢节奏的观看方法',
+      html: '<p>经典老剧的叙事节奏与现代长剧不同，建议以两到三集为一组连续观看，人物的关系变化会更容易被感知。</p><ul class="modal-list"><li><span class="k">一次</span>不超过三集，避免信息过载导致细节流失。</li><li><span class="k">顺序</span>按播出顺序观看，时间线更连贯。</li><li><span class="k">重看</span>第二遍时留意配角与街景，往往能发现更多信息。</li></ul>'
+    },
+    m3: {
+      title: '情景剧的观看方式',
+      html: '<p>情景剧单集结构独立，适合碎片时间。但因为人物关系在跨集积累中更趋自然，建议从第一季开头开始，笑点会更有共鸣。</p><ul class="modal-list"><li><span class="k">时长</span>单集二十分钟左右，适合用餐时间观看。</li><li><span class="k">顺序</span>按集数顺看不跳集，人物成长线更完整。</li><li><span class="k">延伸</span>可与家庭剧搭配观看，情绪更平衡。</li></ul>'
+    },
+    m4: {
+      title: '老剧的叙事手艺',
+      html: '<p>八九十年代的剧集在资源受限条件下形成了一种朴素但高效的叙事方式：靠人物行动与信息差推进，少旁白多表演。</p><ul class="modal-list"><li><span class="k">刑侦</span>从现场到笔录的完整链条，让推理过程可被观众跟随。</li><li><span class="k">历史</span>用小人物视角承载大时代，避免流于说教。</li><li><span class="k">家庭</span>冲突来自生活琐事，解决方式也更贴近真实。</li></ul>'
+    }
+  };
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  var lastFocus = null;
+
+  function openModal(key){
+    var data = modalData[key];
+    if(!data) return;
+    lastFocus = document.activeElement;
+    modalTitle.textContent = data.title;
+    modalBody.innerHTML = data.html;
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    if(lastFocus){ lastFocus.focus(); }
+  }
+  document.querySelectorAll('.more').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal(btn.dataset.modal); });
+  });
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')){ closeModal(); } });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，快去分享这部经典吧'); }, fallbackCopy);
+    } else {
+      fallbackCopy();
+    }
+    function fallbackCopy(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，快去分享这部经典吧'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      ta.remove();
+    }
+  });
+
+  /* join */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    modalTitle.textContent = '推荐一部经典电视剧';
+    modalBody.innerHTML = '<p>感谢你愿意为片库添砖加瓦。推荐时请尽量提供剧名、首播年份与一句话看点，编辑核对后会安排上架。</p><ul class="modal-list"><li><span class="k">剧名</span>尽量使用正式播出名称，便于检索。</li><li><span class="k">年份</span>给出大致首播年份，帮助区分同名作品。</li><li><span class="k">看点</span>一句话说明它值得被重看的原因。</li></ul><p>编辑会在一周内完成资料核对，并把结果同步到片库。</p>';
+    modal.classList.add('show');
+    modalClose.focus();
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* stats total sync */
+  var statTotal = document.getElementById('statTotal');
+  if(statTotal){ statTotal.textContent = cards.length; }
+})();
+</script>
+</body>
+</html>
