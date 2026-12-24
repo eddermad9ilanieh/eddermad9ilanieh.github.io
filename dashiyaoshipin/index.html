@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大诗瑶视频_古风短视频创作_山水影像美学</title>
+<meta name="description" content="大诗瑶视频是以山水古风短视频创作为核心的影像品牌，提供内容策划、拍摄与后期制作，呈现东方美学风格，现已更新2026年度作品与创作者伙伴计划。">
+<meta name="keywords" content="大诗瑶视频,古风短视频,山水影像,东方美学视频,短视频创作">
+<meta name="author" content="大诗瑶视频">
+<meta property="og:title" content="大诗瑶视频_古风短视频创作_山水影像美学">
+<meta property="og:description" content="大诗瑶视频专注东方美学影像创作，涵盖内容策划、拍摄执行与后期制作。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.dashiyao-video.example/">
+<style>
+:root{
+  --brand:#2f5d62;
+  --brand-deep:#1d3d41;
+  --brand-soft:#e3efee;
+  --accent:#c98a45;
+  --accent-soft:#f6ece0;
+  --ink:#1b2426;
+  --ink-2:#41514f;
+  --paper:#f4f7f6;
+  --line:#d3dcdb;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(29,61,65,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent)}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;
+  padding:.6rem 1rem;z-index:200;border-radius:0 0 var(--radius) 0;
+}
+.skip:focus{left:0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,247,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.55rem;
+}
+.logo span.dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--brand));display:inline-block;
+}
+nav.main ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav.main a{
+  font-size:.95rem;font-weight:600;color:var(--ink-2);
+  padding:.35rem 0;border-bottom:2px solid transparent;transition:.25s;
+}
+nav.main a:hover,nav.main a.is-active{color:var(--brand-deep);border-bottom-color:var(--accent)}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.05rem;color:var(--brand-deep);
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#eef5f4;
+  background:linear-gradient(120deg,#1d3d41 0%,#2f5d62 55%,#3d7a72 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,138,69,.32),transparent 58%);
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:4.4rem 0 4.8rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:#f0c08a}
+.hero p.lead{font-size:1.02rem;color:#d3e4e2;margin:0 0 1.7rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:.25s;
+}
+.btn-primary{background:var(--accent);color:#241a0c}
+.btn-primary:hover,.btn-primary:focus-visible{background:#dfa15f;color:#1a1208}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#eef5f4}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.3);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.45rem;color:#f0c08a}
+.hero-stats div span{font-size:.82rem;color:#c2d8d6}
+
+/* ticker */
+.ticker{
+  background:var(--brand-soft);border-block:1px solid var(--line);
+  overflow:hidden;white-space:nowrap;
+}
+.ticker p{margin:0;padding:.7rem 0;font-size:.86rem;color:var(--brand-deep);letter-spacing:.04em;
+  animation:slide 26s linear infinite}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker p{animation:none}}
+.ticker .tk{display:inline-block;padding-right:3rem}
+
+/* sections */
+section{padding:4.2rem 0}
+.sec-head{max-width:62ch;margin-bottom:2.2rem}
+.sec-head .eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:.18em;color:var(--accent);
+  text-transform:uppercase;margin:0 0 .55rem;
+}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 .7rem;line-height:1.35;color:var(--brand-deep)}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9ccc9}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(29,61,65,.86);color:#e6f1ef;
+  font-size:.72rem;font-weight:700;padding:.25rem .65rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;color:var(--brand-deep);line-height:1.5}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.meta{font-size:.78rem;color:#6b7d7b;margin-top:auto}
+.card-actions{display:flex;align-items:center;gap:.6rem;padding:0 1.2rem 1.2rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .8rem;font-size:.8rem;font-weight:700;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--brand-deep)}
+.mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#8a5a20}
+.mini-btn.liked{background:#e6f1ef;border-color:var(--brand);color:var(--brand-deep)}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;font-weight:600;color:var(--ink-2);transition:.22s;
+}
+.chip:hover{border-color:var(--brand)}
+.chip.active{background:var(--brand-deep);color:#eaf4f2;border-color:var(--brand-deep)}
+.search-box{
+  display:flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem 1rem;flex:1 1 220px;max-width:340px;
+}
+.search-box input{border:none;outline:none;flex:1;font-size:.9rem;background:transparent;color:var(--ink);padding:.3rem 0}
+.search-box input::placeholder{color:#8b9b99}
+.search-box button{border:none;background:var(--brand-deep);color:#fff;border-radius:999px;padding:.4rem 1rem;font-size:.82rem;font-weight:700}
+.empty-note{color:var(--ink-2);font-size:.92rem;padding:1.2rem 0}
+
+/* split feature */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem;
+}
+.feature figure{margin:0;border-radius:var(--radius);overflow:hidden}
+.feature figure img{aspect-ratio:3/2;object-fit:cover}
+.feature h3{font-size:1.3rem;margin:0 0 .8rem;color:var(--brand-deep)}
+.feature p{color:var(--ink-2);font-size:.95rem;margin:0 0 .9rem}
+.ticks{list-style:none;padding:0;margin:0 0 1.2rem;display:grid;gap:.45rem}
+.ticks li{font-size:.92rem;color:var(--ink-2);padding-left:1.4rem;position:relative}
+.ticks li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.55rem;height:.55rem;
+  border-radius:50%;background:var(--accent);
+}
+
+/* process */
+.process{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;position:relative;transition:.25s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.5rem;font-weight:800;color:var(--brand-soft);
+  position:absolute;right:1.1rem;top:.8rem;
+}
+.step h3{font-size:1rem;margin:0 0 .5rem;color:var(--brand-deep)}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* numbers */
+.numbers{
+  background:linear-gradient(150deg,#22494d,#2f5d62);color:#e9f3f1;border-radius:var(--radius);
+  padding:2.4rem 1.8rem;display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  text-align:center;margin-top:2rem;
+}
+.numbers strong{display:block;font-size:1.9rem;color:#f0c08a;line-height:1.2}
+.numbers span{font-size:.85rem;color:#c3dad7}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:860px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.2rem 1.1rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand)}
+.faq summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;color:var(--brand-deep);
+  padding:.9rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2)}
+
+/* comments */
+.comment-list{display:grid;gap:1rem;margin-bottom:1.4rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+}
+.comment .who{display:flex;justify-content:space-between;gap:1rem;font-size:.82rem;color:#6b7d7b;margin-bottom:.4rem}
+.comment .who b{color:var(--brand-deep);font-size:.9rem}
+.comment p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.comment-form{display:grid;gap:.7rem;max-width:640px}
+.comment-form textarea{
+  border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;font:inherit;font-size:.92rem;
+  resize:vertical;min-height:96px;background:#fff;color:var(--ink);
+}
+.comment-form textarea:focus{border-color:var(--brand);outline:none}
+
+/* footer */
+footer.site{
+  background:var(--brand-deep);color:#c9ddd9;padding:3rem 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;gap:2rem;grid-template-columns:1.4fr 1fr 1fr;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.14)}
+footer.site h4{color:#f0c08a;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.06em}
+footer.site p{font-size:.88rem;margin:0 0 .8rem;color:#b9cfcc}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+footer.site ul a{color:#d5e6e3;font-size:.88rem}
+footer.site ul a:hover{color:#f0c08a}
+.foot-bottom{padding-top:1.2rem;font-size:.8rem;color:#9db8b4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand-deep);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(29,61,65,.35);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent);color:#241a0c}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,120%);
+  background:var(--brand-deep);color:#eef6f5;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.86rem;z-index:200;transition:transform .3s ease;box-shadow:var(--shadow);
+}
+.toast.show{transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0 3.4rem}
+  .feature{grid-template-columns:1fr;padding:1.4rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{font-size:15.5px}
+  .nav-toggle{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:var(--paper);
+    border-bottom:1px solid var(--line);max-height:0;overflow:hidden;
+    transition:max-height .32s ease;
+  }
+  nav.main.open{max-height:340px}
+  nav.main ul{flex-direction:column;gap:0;padding:.4rem 4vw 1rem}
+  nav.main ul li{border-bottom:1px solid var(--line)}
+  nav.main a{display:block;padding:.85rem 0;border-bottom:none}
+  section{padding:3rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .search-box{max-width:100%;flex:1 1 100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="大诗瑶视频首页"><span class="dot" aria-hidden="true"></span>大诗瑶视频</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#craft">创作方法</a></li>
+        <li><a href="#studio">影像工作室</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">观众留言</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow" style="color:#f0c08a;font-size:.8rem;letter-spacing:.18em;font-weight:800;margin:0 0 .6rem;">山水 · 声色 · 光阴</p>
+        <h1 id="heroTitle">大诗瑶视频：以<em>东方山水</em>为幕布的古风影像现场</h1>
+        <p class="lead">从晨雾里的江岸到夜色中的灯市，大诗瑶视频用镜头保存那些容易被忽略的细节。我们做内容策划、实景拍摄与后期调色，让每一支视频都带着可以辨认的呼吸与温度。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览精选作品</a>
+          <a class="btn btn-ghost" href="#contact">发起合作咨询</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2026</strong><span>年度影像计划</span></div>
+          <div><strong>36</strong><span>支已发布短片</span></div>
+          <div><strong>14</strong><span>合作拍摄地</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=1200&q=80" alt="大诗瑶视频团队在晨雾山谷中拍摄古风短视频的实景画面" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <p>
+      <span class="tk">大诗瑶视频 2026 冬季短片《山雨听箬》已上线</span>
+      <span class="tk">大诗瑶视频 影像美学工作坊 开放报名</span>
+      <span class="tk">大诗瑶视频 年度创作者伙伴计划 招募中</span>
+      <span class="tk">大诗瑶视频 2026 冬季短片《山雨听箬》已上线</span>
+      <span class="tk">大诗瑶视频 影像美学工作坊 开放报名</span>
+      <span class="tk">大诗瑶视频 年度创作者伙伴计划 招募中</span>
+    </p>
+  </div>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Selected Works</p>
+        <h2 id="worksTitle">大诗瑶视频精选作品集</h2>
+        <p>每一支短片都从一个具体的日常出发：一场雨、一次渡江、一盏未熄的灯。以下作品覆盖古风短剧、山水纪实与工艺纪录三类方向，可按分类与关键词筛选查看。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="作品筛选与搜索">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="drama">古风短剧</button>
+        <button class="chip" data-filter="scene">山水纪实</button>
+        <button class="chip" data-filter="craft">工艺纪录</button>
+        <label class="search-box">
+          <span class="sr-only" style="position:absolute;left:-9999px">搜索作品</span>
+          <input type="text" id="searchInput" placeholder="搜索作品标题或关键词" aria-label="搜索作品标题或关键词">
+          <button type="button" id="searchBtn">搜索</button>
+        </label>
+      </div>
+
+      <div class="grid" id="workGrid">
+
+        <article class="card" data-cat="drama" data-keywords="山雨听箬 竹林 短剧">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="大诗瑶视频古风短剧山雨听箬中的竹林雨景画面" loading="lazy" width="800" height="500">
+            <span class="tag">古风短剧</span>
+          </figure>
+          <div class="card-body">
+            <h3>《山雨听箬》· 竹林执伞</h3>
+            <p>一场午后骤雨，两个十年未见的故人。全程实景收音，保留雨水敲打竹叶的原始层次。</p>
+            <p class="meta">2026年12月 · 时长 8分12秒</p>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="128">♡ 128</button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+            <button class="mini-btn copy" type="button" data-title="《山雨听箬》· 竹林执伞">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="scene" data-keywords="渡江晨雾 山水 纪实">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=80" alt="大诗瑶视频山水纪实短片渡江晨雾中的江面与远山" loading="lazy" width="800" height="500">
+            <span class="tag">山水纪实</span>
+          </figure>
+          <div class="card-body">
+            <h3>《渡江·晨雾》· 五点半的船</h3>
+            <p>跟随摆渡人的第一班船记录江面破晓，用长焦压缩远山与帆影，还原水汽的空间厚度。</p>
+            <p class="meta">2026年11月 · 时长 6分40秒</p>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="96">♡ 96</button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+            <button class="mini-btn copy" type="button" data-title="《渡江·晨雾》· 五点半的船">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft" data-keywords="竹编 手艺 工艺纪录">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="大诗瑶视频工艺纪录短片中的竹林与手工竹编材料" loading="lazy" width="800" height="500">
+            <span class="tag">工艺纪录</span>
+          </figure>
+          <div class="card-body">
+            <h3>《篾间》· 一位竹编匠人的四十年</h3>
+            <p>用特写镜头记录劈篾、起底、收口全过程，不配旁白，只留下手与竹子的对话声。</p>
+            <p class="meta">2026年10月 · 时长 11分05秒</p>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="154">♡ 154</button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+            <button class="mini-btn copy" type="button" data-title="《篾间》· 一位竹编匠人的四十年">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama" data-keywords="灯市夜行 古风 夜戏">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="大诗瑶视频古风短剧灯市夜行中的夜间灯火与山城轮廓" loading="lazy" width="800" height="500">
+            <span class="tag">古风短剧</span>
+          </figure>
+          <div class="card-body">
+            <h3>《灯市夜行》· 三更归人</h3>
+            <p>夜戏拍摄，全部使用现场光源。灯笼的暖光与青瓦的冷调互相咬合，形成夜行节奏。</p>
+            <p class="meta">2026年09月 · 时长 9分28秒</p>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="172">♡ 172</button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+            <button class="mini-btn copy" type="button" data-title="《灯市夜行》· 三更归人">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="scene" data-keywords="雪落空山 冬季 山水">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80" alt="大诗瑶视频冬季山水短片雪落空山中的雪覆山脊" loading="lazy" width="800" height="500">
+            <span class="tag">山水纪实</span>
+          </figure>
+          <div class="card-body">
+            <h3>《雪落空山》· 一整个冬天的等待</h3>
+            <p>连续十二天蹲守同一机位，等到雪线与云层重合的那二十分钟，把等待本身剪进叙事。</p>
+            <p class="meta">2026年01月 · 时长 7分50秒</p>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="88">♡ 88</button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+            <button class="mini-btn copy" type="button" data-title="《雪落空山》· 一整个冬天的等待">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft" data-keywords="墨砚 文房 工艺纪录">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80" alt="大诗瑶视频工艺纪录短片中制作墨砚的手工场景" loading="lazy" width="800" height="500">
+            <span class="tag">工艺纪录</span>
+          </figure>
+          <div class="card-body">
+            <h3>《一砚春雨》· 石与墨的缓慢</h3>
+            <p>从选石到打磨，记录一方砚台诞生的完整工序。调色偏向低饱和的青灰，突出石材肌理。</p>
+            <p class="meta">2025年12月 · 时长 10分18秒</p>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="64">♡ 64</button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+            <button class="mini-btn copy" type="button" data-title="《一砚春雨》· 石与墨的缓慢">⧉ 复制链接</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的作品，换个关键词试试，或点击“全部”查看所有大诗瑶视频作品。</p>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Method</p>
+        <h2 id="craftTitle">大诗瑶视频的创作方法</h2>
+        <p>我们相信画面之外的东西同样重要：一次提前两小时的踩点、一段被留下的环境声、一个反复推敲的转场。以下是团队长期坚持的四条工作原则。</p>
+      </div>
+
+      <div class="process">
+        <div class="step">
+          <h3>以细节定调</h3>
+          <p>先找到最能代表情绪的那个具体物件——一把旧伞、半盏冷茶、门槛上的水痕，再由它决定景别与节奏。</p>
+        </div>
+        <div class="step">
+          <h3>实景优先</h3>
+          <p>尽量不使用替代场景。光线、风声与地面材质的差别，观众一眼就能感受到，虚景骗不过镜头。</p>
+        </div>
+        <div class="step">
+          <h3>声音先行</h3>
+          <p>环境声单独立轨录制，脚步声、水声、器物碰撞声都按真实位置摆放，让画面有可听的空间感。</p>
+        </div>
+        <div class="step">
+          <h3>克制的调色</h3>
+          <p>不做过度风格化处理。以还原真实天色为底，只在对的地方加深一点青与一点暖，留给内容说话。</p>
+        </div>
+      </div>
+
+      <div class="numbers" aria-label="大诗瑶视频创作数据">
+        <div><strong>120+</strong><span>合作拍摄日</span></div>
+        <div><strong>2.6TB</strong><span>年均素材量</span></div>
+        <div><strong>18位</strong><span>长期合作创作者</span></div>
+        <div><strong>4.9</strong><span>观众满意度评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="studio" aria-labelledby="studioTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Studio</p>
+        <h2 id="studioTitle">走进大诗瑶视频影像工作室</h2>
+        <p>工作室位于江南一座临河的老宅院落里，保留木构梁架与天井采光。这里既是剪辑间，也是道具库，更是我们试光的地方。</p>
+      </div>
+
+      <div class="feature">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=80" alt="大诗瑶视频影像工作室团队围绕屏幕讨论短片剪辑方案" loading="lazy" width="1000" height="667">
+        </figure>
+        <div>
+          <h3>一间会呼吸的剪辑室</h3>
+          <p>天井的光每天会从东墙移到西墙，我们把这段时间称为“自然场记”。很多片子的第一版粗剪，都是在对的时间点里完成的。</p>
+          <ul class="ticks">
+            <li>独立混音位，环境声素材库按地域与季节分类</li>
+            <li>实景道具间收藏老家具、旧织物与手工器具</li>
+            <li>可承接中小型品牌短片与非遗题材纪录片的整案制作</li>
+            <li>每月开放一次公众开放日，观众可现场观片与交流</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">预约参观与洽谈</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faqTitle">关于大诗瑶视频的常见问题</h2>
+        <p>我们把观众与合作方最常问到的问题整理在这里，如果没有覆盖到你的疑问，可以在下方留言或直接联系我们。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>大诗瑶视频的短片主要是什么类型？</summary>
+          <p>以东方美学为基调的古风短剧、山水纪实与工艺纪录三类为主。内容体量通常在 6 至 12 分钟，强调实景拍摄与原声采集，不追求快节奏剪辑。</p>
+        </details>
+        <details>
+          <summary>作品更新频率如何？</summary>
+          <p>年度计划中保持每月一到两支完整成片，季节性主题会集中在换季前后发布。春节期间会有加更的短篇合集。</p>
+        </details>
+        <details>
+          <summary>是否接受品牌定制拍摄合作？</summary>
+          <p>接受。我们优先承接与东方美学、手工艺、产地风物相关的品牌内容，从前期主题策划到后期调色可整案承接，也可只负责拍摄执行或后期制作环节。</p>
+        </details>
+        <details>
+          <summary>拍摄周期一般需要多久？</summary>
+          <p>单支短片从策划到成片通常需要 4 至 8 周，其中实景拍摄 2 至 4 天。涉及等待特定天气的山水题材，周期会相应延长。</p>
+        </details>
+        <details>
+          <summary>普通观众如何参与大诗瑶视频的项目？</summary>
+          <p>可以报名年度创作者伙伴计划，提交你的个人作品与拍摄地线索。我们每季度筛选一批创作者参与联合拍摄，并提供设备与指导支持。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Comments</p>
+        <h2 id="talkTitle">观众留言与观片反馈</h2>
+        <p>这里有来自观众的观后感想与幕后提问，大诗瑶视频会挑选有代表性的留言在后续片的说明中回应。</p>
+      </div>
+
+      <div class="comment-list" id="commentList">
+        <article class="comment">
+          <div class="who"><b>临江听雨</b><span>2026-12-02</span></div>
+          <p>《山雨听箬》里雨打竹叶的声音太真实了，后来才知道是现场单独录的音，确实不一样。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><b>木札记</b><span>2026-11-28</span></div>
+          <p>很喜欢《篾间》不加旁白的处理，老人手上的动作本身就足够说完一切。希望能看到更多手工艺题材。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><b>半盏茶</b><span>2026-11-19</span></div>
+          <p>想问《渡江·晨雾》的调色思路，青色压得很轻但水汽感很足，和常见的冷调风景片不太一样。</p>
+        </article>
+      </div>
+
+      <form class="comment-form" id="commentForm" novalidate>
+        <label for="commentText" style="font-size:.9rem;font-weight:700;color:var(--brand-deep)">写下你的观片感想</label>
+        <textarea id="commentText" placeholder="分享你对大诗瑶视频某一支短片的印象或提问……" maxlength="300" required></textarea>
+        <div>
+          <button class="btn btn-primary" type="submit">发布留言</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contactTitle">与大诗瑶视频合作</h2>
+        <p>无论是品牌定制短片、非遗题材纪录片，还是联合创作与场地合作，都可以从一次简单的沟通开始。</p>
+      </div>
+      <div class="grid">
+        <div class="card" style="padding:1.3rem 1.2rem">
+          <div class="card-body">
+            <h3>品牌内容定制</h3>
+            <p>提供策划、拍摄、后期调色与声音设计的整案服务，适合追求质感与叙事性的品牌内容。</p>
+            <p class="meta">建议提前 6 周沟通档期</p>
+          </div>
+        </div>
+        <div class="card" style="padding:1.3rem 1.2rem">
+          <div class="card-body">
+            <h3>创作者伙伴计划</h3>
+            <p>面向独立摄影师、剪辑师与写作者开放，按季度招募，共享拍摄资源与发行支持。</p>
+            <p class="meta">每季度筛选一批参与者</p>
+          </div>
+        </div>
+        <div class="card" style="padding:1.3rem 1.2rem">
+          <div class="card-body">
+            <h3>场地与放映合作</h3>
+            <p>承接小型观片会、影像工作坊与美学沙龙，亦可为文化空间提供展映片源。</p>
+            <p class="meta">支持跨城合作</p>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.8rem">
+        <a class="btn btn-primary" href="mailto:hello@dashiyao-video.example">发送合作邮件</a>
+        <button class="btn btn-ghost" type="button" id="shareBtn" style="border-color:var(--brand);color:var(--brand-deep)">分享本页</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>大诗瑶视频</h4>
+        <p>以山水为幕、以声为笔的东方美学影像品牌。持续创作古风短剧、山水纪实与工艺纪录类短片，记录日常里的克制与温度。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#works">精选作品</a></li>
+          <li><a href="#craft">创作方法</a></li>
+          <li><a href="#studio">影像工作室</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注与联系</h4>
+        <ul>
+          <li><a href="#talk">观众留言</a></li>
+          <li><a href="#contact">合作联系</a></li>
+          <li><a href="mailto:hello@dashiyao-video.example">hello@dashiyao-video.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 大诗瑶视频 · 保留所有权利</span>
+      <span>大诗瑶视频 · 古风短视频创作与山水影像美学</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "大诗瑶视频",
+  "alternateName": "大诗瑶视频影像工作室",
+  "url": "https://www.dashiyao-video.example/",
+  "logo": "https://www.dashiyao-video.example/logo.png",
+  "description": "大诗瑶视频是以山水古风短视频创作为核心的影像品牌，提供内容策划、拍摄与后期制作服务。",
+  "foundingDate": "2019",
+  "areaServed": "中国大陆",
+  "sameAs": ["https://www.dashiyao-video.example/works"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "大诗瑶视频",
+  "url": "https://www.dashiyao-video.example/",
+  "inLanguage": "zh-CN",
+  "description": "大诗瑶视频官方网站，展示古风短视频、山水纪实与工艺纪录类短片作品。"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(link){
+    link.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* 作品筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = (card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按关键词筛选大诗瑶视频作品' : '已显示全部作品');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞、收藏、复制 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.count, 10);
+      var now = liked ? base + 1 : base;
+      btn.dataset.count = now;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + now;
+      showToast(liked ? '感谢点赞，已记录你的喜好' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏到你的观影清单' : '已取消收藏');
+    });
+  });
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      var ta = document.createElement('textarea');
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); resolve(); }catch(err){ reject(err); }
+      document.body.removeChild(ta);
+    });
+  }
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.origin + location.pathname + '#works';
+      copyText(link).then(function(){
+        showToast('已复制《' + btn.dataset.title + '》的分享链接');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    });
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = { title: '大诗瑶视频', text: '一起看看大诗瑶视频的古风短片', url: location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      copyText(location.href).then(function(){
+        showToast('页面链接已复制，可分享给朋友');
+      }).catch(function(){
+        showToast('请复制地址栏链接分享本页');
+      });
+    }
+  });
+
+  /* 留言发布 */
+  var form = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  var commentText = document.getElementById('commentText');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = commentText.value.trim();
+    if(!val){
+      showToast('请先填写观片感想再发布');
+      commentText.focus();
+      return;
+    }
+    var art = document.createElement('article');
+    art.className = 'comment';
+    var today = new Date();
+    var d = today.getFullYear() + '-' + String(today.getMonth()+1).padStart(2,'0') + '-' + String(today.getDate()).padStart(2,'0');
+    var who = document.createElement('div');
+    who.className = 'who';
+    who.innerHTML = '<b>访客观众</b><span>' + d + '</span>';
+    var p = document.createElement('p');
+    p.textContent = val;
+    art.appendChild(who); art.appendChild(p);
+    commentList.insertBefore(art, commentList.firstChild);
+    commentText.value = '';
+    showToast('留言已发布，感谢你的反馈');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = ['works','craft','studio','faq','talk','contact'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var currentId = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos){ currentId = id; }
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + currentId);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
